@@ -1,0 +1,8 @@
+{
+  "name": "Remix KavachPay — UPI \u0026 Number Security",
+  "description": "Mobile-first Indian UPI payments app featuring a Number Security \u0026 Linkage Center to monitor linked bank accounts, active devices, and SIM security alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
